@@ -14,6 +14,7 @@ Flutter · Dart · Kotlin · Swift · Firebase · Play Billing · StoreKit · Cl
 ![iOS](https://img.shields.io/badge/iOS-000000?logo=apple&logoColor=white)
 ![Android TV](https://img.shields.io/badge/Android%20TV-unreleased-D9822B?logo=androidtv&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+![For sale](https://img.shields.io/badge/Product-For%20sale-7C4DFF)
 
 <table>
   <tr>
@@ -34,6 +35,14 @@ Flutter · Dart · Kotlin · Swift · Firebase · Play Billing · StoreKit · Cl
 </p>
 
 The Android TV companion app is **engineered but not publicly released**. There is **no TV store link** in this showcase. TV capability is described in the docs and shown only through launcher banner artwork labelled as artwork.
+
+<!-- fw-sale:start -->
+## Reach & Availability
+
+| | |
+|---|---|
+| **Product sale** | This is a Future Watch product and it is **available to buy or license** for your own business. [Ask about buying Hearthboard](https://futurewatch.co/contact?type=product&ref=hearthboard) or email [rehan@futurewatch.co](mailto:rehan@futurewatch.co). |
+<!-- fw-sale:end -->
 
 ## Product at a Glance
 
